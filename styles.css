@@ -1,0 +1,118 @@
+:root{
+  --bg:#f3f6fa;
+  --card:#fff;
+  --accent:#1e88ff;
+  --muted:#97a6b8;
+  --text:#0b1220;
+  --radius:14px;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;
+  background:var(--bg);
+  color:var(--text);
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:32px;
+}
+
+.card{
+  background:var(--card);
+  width:min(420px, 100%);
+  padding:32px;
+  border-radius:var(--radius);
+  box-shadow:0 10px 30px rgba(11,18,32,0.06);
+}
+
+.card h1{
+  margin:0 0 6px;
+  font-size:22px;
+  font-weight:700;
+}
+
+.hint{
+  margin:0 0 18px;
+  color:var(--muted);
+  font-size:13px;
+}
+
+.inputs{
+  display:flex;
+  gap:15px; /* consistent gap requested */
+  margin-bottom:20px;
+  align-items:stretch;
+  width:100%;
+}
+
+.inputs input{
+  flex:1; /* day & month default */
+  width:100%;
+  min-width:0;
+  height:56px; /* equal height */
+  padding:14px;
+  border:1px solid #e6eef6;
+  border-radius:10px;
+  font-size:14px;
+  text-align:center;
+  background:#fbfdff;
+}
+
+/* make Year slightly wider to comfortably fit 4 digits */
+.inputs input#year{
+  flex:1.4;
+}
+
+.btn{
+  width:100%;
+  background:linear-gradient(180deg,var(--accent),#1673e8);
+  color:#fff;
+  border:none;
+  padding:12px 16px;
+  margin:10px 0 18px;
+  font-weight:600;
+  border-radius:28px;
+  cursor:pointer;
+}
+
+.result{
+  margin-top:2rem; /* more separation from the button */
+  line-height:1.6; /* requested line-height */
+}
+
+.value{
+  font-size:36px;
+  font-weight:800;
+  color:#0b1220;
+  margin:10px 0;
+  display:flex;
+  gap:10px;
+  align-items:baseline; /* align numbers and labels on same baseline */
+}
+
+.value span{
+  color:var(--accent);
+  margin-right:8px;
+  min-width:64px;
+  display:inline-block;
+  font-size:44px; /* slightly larger for emphasis */
+  font-weight:800;
+  text-align:right;
+}
+
+@media (max-width: 480px){
+  body{
+    padding:16px;
+  }
+
+  .card{
+    padding:20px;
+  }
+
+  .inputs{
+    gap:10px;
+  }
+}

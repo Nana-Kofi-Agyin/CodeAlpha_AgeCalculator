@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Age Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <h1>How old are you?</h1>
+      <p class="hint">Enter your birth date below to see your exact age.</p>
+
+      <form id="ageForm" autocomplete="off" onsubmit="return false;">
+        <div class="inputs">
+          <input id="day" name="day" placeholder="DD" maxlength="2" inputmode="numeric" />
+          <input id="month" name="month" placeholder="MM" maxlength="2" inputmode="numeric" />
+          <input id="year" name="year" placeholder="YYYY" maxlength="4" inputmode="numeric" />
+        </div>
+
+        <button id="calc" type="button" class="btn">Calculate Age</button>
+      </form>
+
+      <div class="result">
+        <div class="value"><span id="years">--</span> years</div>
+        <div class="value"><span id="months">--</span> months</div>
+        <div class="value"><span id="days">--</span> days</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
